@@ -1,0 +1,22 @@
+name: AirliftStyle
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  AirliftStyle:
+    type: application
+    platform: iOS
+    sources:
+      - path: AirliftStyle
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.AirliftStyle
+        PRODUCT_NAME: AirliftStyle
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: AirliftStyle
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
